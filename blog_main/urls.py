@@ -26,6 +26,7 @@ urlpatterns = [
     path('',views.home,name='home'),
     path('category/',include('blogs.urls')),
     path('blogs/<slug:slug>/',BlogsView.blogs, name='blogs'),
+    path('dashboard/',include('dashboards.urls')),
 
     ##search endpoint
     path('blogs/search/',BlogsView.search,name='search'),
